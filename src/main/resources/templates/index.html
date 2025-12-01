@@ -65,6 +65,14 @@
                 <label for="date" class="form-label">Date</label>
                 <input type="date" class="form-control" id="date" name="date" th:value="${date}" required>
               </div>
+              <div class="mb-3">
+                <label for="scope" class="form-label">Scope</label>
+                <select class="form-select" id="scope" name="scope">
+                  <option value="" th:selected="${scope == null or scope == ''}">All (no filter)</option>
+                  <option value="national" th:selected="${scope == 'national'}">National</option>
+                  <option value="regional" th:selected="${scope == 'regional'}">Regional</option>
+                </select>
+              </div>
               <div class="d-grid gap-2">
                 <button type="submit" class="btn btn-primary">Check Holiday</button>
               </div>

@@ -27,12 +27,15 @@ public class HolidayController {
   @GetMapping("/check")
   public String checkHoliday(@RequestParam(name = "country") String country,
       @RequestParam(name = "date") LocalDate date,
+      @RequestParam(name = "scope", required = false) String scope,
       Model model) {
-    boolean isHoliday = holidayService.isHoliday(country, date);
-    String message = String.format("Checking if %s is a holiday in %s...", date, country);
+    boolean isHoliday = holidayService.isHoliday(country, date, scope);
+    String scopeText = (scope != null && !scope.isEmpty()) ? " (" + scope + ")" : "";
+    String message = String.format("Checking if %s is a holiday in %s%s...", date, country, scopeText);
 
     model.addAttribute("country", country);
     model.addAttribute("date", date);
+    model.addAttribute("scope", scope);
     model.addAttribute("message", message);
     model.addAttribute("result", isHoliday);
     model.addAttribute("checked", true);

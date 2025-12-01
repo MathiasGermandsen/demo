@@ -1,0 +1,55 @@
+# Git
+.git
+.gitignore
+
+# IDE
+.idea
+*.iml
+.vscode
+*.swp
+*.swo
+
+# Build outputs
+target/
+*.class
+*.jar
+*.war
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Spec files (not needed in container)
+specs/
+.specify/
+
+# Docker files (avoid recursive copy)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Home Assistant config (separate volume)
+homeassistant-config/
+homeassistant-backups/
+
+# Environment files with secrets
+.env
+*.env.local
+
+# Test files
+src/test/
+
+# Documentation
+*.md
+!README.md
