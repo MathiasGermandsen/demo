@@ -110,12 +110,13 @@ docker build -t demo:latest .
 
 ### Environment Variables
 
-| Variable                 | Description                   |
-| ------------------------ | ----------------------------- |
-| `SPRING_PROFILES_ACTIVE` | Set to `docker` in containers |
-| `DEMO_SERVICE_URL`       | Backend API URL               |
-| `ORBIS_CLIENT_ID`        | OAuth2 client ID              |
-| `ORBIS_CLIENT_SECRET`    | OAuth2 client secret          |
+| Variable                   | Description                         |
+| -------------------------- | ----------------------------------- |
+| `SPRING_PROFILES_ACTIVE`   | Set to `docker` in containers       |
+| `DEMO_SERVICE_URL`         | Backend API URL                     |
+| `ENTRA_CLIENT_ID`          | OAuth2 Entra client ID              |
+| `ENTRA_CLIENT_SECRET`      | OAuth2 Entra client secret          |
+| `ORBIS_API_CLIENT_ID`      | Orbis API client ID                 |
 
 ## Development
 
