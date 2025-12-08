@@ -29,8 +29,9 @@ rest_command:
       Content-Type: "application/json"
     payload: >
       {
-        "country": "{{ country }}",
-        "date": "{{ date }}"
+        "countryCode": "{{ country }}",
+        "date": "{{ date }}",
+        "scope": "{{ scope }}"
       }
     timeout: 10
   
