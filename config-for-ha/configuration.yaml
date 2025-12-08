@@ -23,7 +23,7 @@ google_assistant:
 
 rest_command:
   check_holiday_api:
-    url: "http://localhost:8080/check?country=&date="      
+    url: "http://localhost:8080/api/holidays/check?country=&date="      
     method: POST                                     
     headers:
       Content-Type: "application/json"
